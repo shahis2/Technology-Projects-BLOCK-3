@@ -29,7 +29,10 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Who can read this file?
+  Ans- this file only read the owner or user. 
 - How does file permission protect confidentiality?
+  Ans- The file permissions protect confidentiality by allowing only authorised users to access and read sensitive information.
+
 
 ## Part 2 – Integrity
 
@@ -51,7 +54,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 ** Questions**
 - Did the hash change?
+  Ans- yes.
 - Why do security systems use hashing?
+  Ans- To protect passwords, verify data integrity, and detect unauthorised changes to files.
 
 
 # Part 3 – Availability
@@ -68,7 +73,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Why is system uptime important?
+  Ans- It is important because it shows how long a system has been running and helps monitor its reliability, availability, and performance.
 - What happens if a system is unavailable?
+  Ans- If a system is unavailable, users cannot access its services or data, causing downtime, work delays, and possible financial losses.
 
 ## Deliverables
 Include:
@@ -77,3 +84,4 @@ Include:
 - Answers to questions
 - Reflection
     >Explain how this activity demonstrated the CIA triad.
+    >Ans- This activity demonstrated the CIA triad through confidentiality, integrity and availability.
