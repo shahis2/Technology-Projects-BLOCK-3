@@ -25,7 +25,9 @@ Run:
 ### Questions
 
 1.  What message appears after enabling the firewall?
-2.  Why are firewalls important?
+  Ans- The message usually appears as firewall is active and enable on system startup.
+3.  Why are firewalls important?
+  Ans- Because they protect system by blocking unauthorised network access and preventing potential cyberattacks
 
 ------------------------------------------------------------------------
 
@@ -43,7 +45,9 @@ Run:
 ### Questions
 
 1.  What rule was added?
-2.  Why must SSH be allowed?
+Ans- A firewall rule was added to allow or block specific network traffic, such as allowing SSH connections on part 22
+3.  Why must SSH be allowed?
+Ans- SSH must be allowed to enable secure remote access to a system for administration and management.
 
 ### Reflection
 
